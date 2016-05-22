@@ -25,7 +25,9 @@ If you are *not* using a `GridLayoutManager` you just need to add the `StickyHea
 ```java
 RecyclerView rv = ( RecyclerView ) findViewById( R.id.recyclerView );
 ViewGroup sticky = ( ViewGroup ) findViewById( R.id.sticky );
-rv.addItemDecoration( new StickyHeaderItemDecoration( manager, headerProvider, sticky) );
+rv.addItemDecoration( 
+    new StickyHeaderItemDecoration( manager, headerProvider, sticky) 
+);
 ```
 
 If your header view is not fully opaque, you have to provide the background color of the `Canvas` on which your  `RecyclerView` is drawn.
